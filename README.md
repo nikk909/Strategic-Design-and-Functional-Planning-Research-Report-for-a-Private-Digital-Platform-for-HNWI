@@ -284,13 +284,115 @@ Both sides must agree before connecting (two-way matching).
 
 ## References
 
-This report is based on research from multiple sources including:
-- Capgemini World Wealth Report 2025
-- Hurun Research Institute reports
-- Industry analysis from wealth management platforms
-- User behavior studies from financial institutions
+This report is based on research from multiple sources. Key references include:
 
-For full reference list, see the original Chinese report.
+### Market Data and Wealth Reports
+
+[1] [High Net Worth Individuals by Country 2025](https://worldpopulationreview.com/country-rankings/high-net-worth-individuals-by-country)
+
+[2] [US Adds 562,000 Millionaires as Global Wealth Climbs, Capgemini Finds](https://californiainsider.com/california-news/business/personal-finance/us-adds-562000-millionaires-as-global-wealth-climbs-capgemini-finds-5867709)
+
+[3] [World Wealth Report 2025](https://www.capgemini.com/insights/research-library/world-wealth-report/)
+
+[4] [Hurun Report - Hurun Global Rich List 2025](https://www.hurun.net/en-US/Info/Detail?num=2QJ1CKW4OBC4)
+
+[5] [Directing the Next Era of Affluence By Capgemini Research Institute](https://worldluxurychamber.com/world-wealth-report-2025-generational-wealth-transfer/)
+
+[6] [Capturing HNWI loyalty across generations](https://www.capgemini.com/be-en/insights/research-library/capturing-hnwi-loyalty-across-generations/)
+
+### Competitive Platforms
+
+[7] [TIGER 21 - Premier Peer Membership Network for Ultra-High-Net-Worth Individuals](https://www.torontosuntimes.com/news/tiger-21-premier-peer-membership-network-for-ultra-high-net-worth-individuals-launches-two-new-groups-in-india-with-mumbai-and-bengaluru20251031172805/)
+
+[8] [YPO Connect+](https://www2.ypoconnect.org/)
+
+[9] [YPO Santa Barbara](https://yposb.chapterpro.com/frontend/yposb/index.php)
+
+[10] [Young President's Organization](https://pacscenter.stanford.edu/philanthropist-resource/young-presidents-organization/)
+
+[11] [LinkedIn Premium in 2025](https://blog.photofeeler.com/linkedin-premium/)
+
+[12] [What is LinkedIn Premium? A Complete Guide for B2B Marketers in 2025](https://team-maia.com/what-is-linkedin-premium-2025/)
+
+[13] [Soho House membership](https://www.sohohouse.com/en-us/membership)
+
+[14] [Soho House App](https://www.sohohouse.com/en-us/app)
+
+[15] [Soho House | Members' Clubs](https://www.sohohouse.com/?1430383667)
+
+### Wealth Management Platforms
+
+[16] [Altoo Client Survey: Wealth Platform Core to Family Office Operations](https://www.tmcnet.com/tmcnet/mobile-world-congress/news/2025/09/30/10263285.htm)
+
+[17] [d1g1t Recognized as a Top Platform in The Oasis Group's Peaks Wealth Platform Research Report](https://www.d1g1t.com/resources/blogs/d1g1t-recognized-as-a-top-platform-in-the-oasis-groups-peaks-wealth-platform-research-report/)
+
+[18] [Eton Solutions | The Only Integrated WealthAI Platform](https://eton-solutions.com/)
+
+[19] [Best Brokers for High Net Worth Individuals in the United States in 2025](https://brokerchooser.com/best-brokers/best-brokers-for-high-net-worth-individuals-in-the-united-states)
+
+[20] [StratiFi - AI Platform for Wealth Management](https://www.stratifi.com)
+
+[21] [The AI-Native Engagement Layer for Wealth Management Teams](https://nextvestment.com/solutions/wealth-management)
+
+[22] [HSBC launches AI-powered Wealth Intelligence platform](https://fintech.global/2025/09/18/hsbc-launches-ai-powered-wealth-intelligence-platform/)
+
+[23] [SmartsAI Contracts Launches AI Wealth 3.0](https://cryptoadventure.com/smartsai-contracts-launches-ai-wealth-3-0-ushering-in-a-new-era-of-personalized-wealth-management/)
+
+[24] [Gate Officially Launches Exclusive Private Wealth Management Service for High-Net-Worth Clients](https://www.gatexx.net/learn/articles/gate-officially-launches-exclusive-private-wealth-management-service--for-high-net-worth-clients-pioneering-a-new-trend-in-digital-finance/12589)
+
+[25] [Introducing NewEdge's Ultra High Net Worth Investment Platform](https://orielipo.com/introducing-newedges-ultra-high-net-worth-investment-platform/)
+
+### HNWI Behavior and Expectations
+
+[26] [Four Emerging HNWI Expectations Wealth Managers Must Meet](https://insight.factset.com/four-emerging-hnwi-expectations-wealth-managers-must-meet?hs_amp=true)
+
+[27] [TOP 20 AFFLUENT MARKETING STATISTICS 2025](https://www.amraandelma.com/affluent-marketing-statistics/)
+
+[28] [How to Redesign Your Financial Advisor Website for HNW Clients](https://blog.paladindigitalmarketing.com/how-to-redesign-your-financial-advisor-website-for-hnw-clients)
+
+### Investment Platforms and Monetization
+
+[29] [Will Online Investment Platforms Boost Profits in 2025?](https://businessplan-templates.com/blogs/profits/online-investment-platforms)
+
+[30] [What Strategies Boost Sales and Profitability of Investment Management Platform Businesses?](https://bplan.ai/blogs/sales-strategy/investment-management-platform-sales-strategy)
+
+[31] [Monetization Strategies for FinTech Apps](https://community.nasscom.in/communities/fintech/monetization-strategies-fintech-apps)
+
+[32] [How Can 5 Financial Planning Apps Maximize Your Profitability?](https://startupfinancialprojection.com/blogs/profitability/financial-planning-apps)
+
+### Security and Privacy
+
+[33] [Data Protection - BNP Paribas](https://group.bnpparibas/en/data-protection)
+
+[34] [Protecting Client Assets in Wealth Management through Encryption in Use](https://paperclip.com/protecting-client-assets-in-wealth-management-through-encryption-in-use/)
+
+[35] [Privacy Statement (EU)](https://www.foinikaswealth.com/privacy-statement-eu/)
+
+[36] [Securing Wealth in the Age of Digital Threats](https://www.oppenheimer.com/news-media/2025/insights/articles/august/securing-wealth-in-the-age-of-digital-threats)
+
+[37] [Privacy Policy & Terms of Use](https://www.wealthcaregdx.com/about-us/privacy-policy-terms-of-use/)
+
+[38] [Protecting Financial Data Privacy in the Age of Artificial Intelligence](https://www.dfinsolutions.com/knowledge-hub/blog/knowledge-resources/protecting-financial-data-privacy-age-artificial)
+
+[39] [Cybersecurity for High Net Worth Individuals](https://www.cradvise.com/insights/cyber-for-hnwi)
+
+[40] [Cyber Security for High Net Worth Individuals](https://www.onecollab.co.uk/sectors/high-net-worth-individuals/)
+
+[41] [Cyber Insurance Solutions](https://www.hni.com/cyber)
+
+[42] [The rise of identity theft for high-net-worth individuals](https://www.huntington.com/private-bank/insights/risk-management/identity-theft-hnwi)
+
+[43] [Privatimus Now Providing Security and Risk Mitigation](https://www.prlog.org/12229845-privatimus-now-providing-security-and-risk-mitigation.html)
+
+[44] [Advanced Threat Detection for High-Net-Worth Clients: A Proactive Approach](https://www.plumbbillpay.com/hnwi-client-advanced-threat-detection/)
+
+### Additional Resources
+
+[45] [Executive Summary - RBC Capgemini 2014 Asia-Pacific Report (PDF)](http://phoenixwealth.com.au/wp-content/uploads/2014/10/2014-RBC-Capgemini-2014-Asia-Pacific-Report-2014.10.22.pdf)
+
+[46] [Rich People and Technology: Digital Expectations Growth (PDF)](https://www.strategyand.pwc.com/cn/zh/reports/2018/sink-or-swim-cn.pdf)
+
+For the complete reference list including Chinese sources, please see the original Chinese research report.
 
 ---
 
