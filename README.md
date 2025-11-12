@@ -2,11 +2,11 @@
 
 ## Project Overview
 
-The world of wealth is changing fast. High Net Worth Individuals (HNWI) need better digital services. In 2024, the number of HNWI grew by 2.6% to 23.4 million people worldwide. Their total wealth grew by 4.2%. China has 6.2 million HNWI, which is 20% of the global total.
+The world of wealth is changing fast. High Net Worth Individuals (HNWI) need better digital services. In 2024, the number of HNWI grew by 2.6% to 23.4 million people worldwide. Their total wealth grew by 4.2%[(14)](https://californiainsider.com/california-news/business/personal-finance/us-adds-562000-millionaires-as-global-wealth-climbs-capgemini-finds-5867709). China has 6.2 million HNWI, which is 20% of the global total[(12)](https://worldpopulationreview.com/country-rankings/high-net-worth-individuals-by-country).
 
 By 2048, about $83.5 trillion will pass to the next generation. This "great wealth transfer" is changing how wealth management works.
 
-Today, HNWI want different things from digital services. In China, HNWI care 57% more about digital service experience. 71% of wealth managers say the next generation prefers "digital-first" services. Old offline services cannot meet these needs anymore.
+Today, HNWI want different things from digital services. In China, HNWI care 57% more about digital service experience[(7)](https://www.finebi.com/blog/article/68be8eef28946ecca8ae9ab1). 71% of wealth managers say the next generation prefers "digital-first" services. Old offline services cannot meet these needs anymore.
 
 This report designs 3-5 core features for a private digital platform for HNWI. It looks at user needs, competition, and creates a plan with clear advantages and business value.
 
@@ -14,30 +14,30 @@ This report designs 3-5 core features for a private digital platform for HNWI. I
 
 ### 1.1 Target Group Profile
 
-Different groups define HNWI in slightly different ways. In China:
+Different groups define HNWI in slightly different ways. In China[(11)](http://finance.sina.cn/2025-07-01/detail-infcyiih6617138.d.html):
 - **Wealthy families**: Net worth over 6 million yuan (5.128 million households)
 - **High net worth families**: Net worth over 10 million yuan (2.066 million households)
 - **Ultra high net worth families**: Net worth over 100 million yuan (130,000 households)
 
 Globally, HNWI usually means people with over $1 million in investable assets. Ultra HNWI (UHNW) means over $10 million.
 
-**Young HNWI** (Gen X, Millennials, Gen Z) are different:
+**Young HNWI** (Gen X, Millennials, Gen Z) are different[(40)](https://worldluxurychamber.com/world-wealth-report-2025-generational-wealth-transfer/):
 - They take more risks
 - They like alternative investments (private equity, crypto)
-- 81% plan to leave their parents' wealth managers
+- 81% plan to leave their parents' wealth managers[(42)](https://www.capgemini.com/be-en/insights/research-library/capturing-hnwi-loyalty-across-generations/)
 - Main reasons: no digital channels (46%), no alternative investments (33%), not enough value-added services (25%)
 
 **Location**: HNWI live mostly in big cities. In China, 40% of millionaire families live in Beijing, Shanghai, Shenzhen, and Guangzhou.
 
 ### 1.2 Digital Behavior and Core Expectations
 
-HNWI show **"digital-first, value-focused"** behavior:
+HNWI show **"digital-first, value-focused"** behavior[(10)](https://www.strategyand.pwc.com/cn/zh/reports/2018/sink-or-swim-cn.pdf):
 - 69% use online and mobile banking
 - Over 40% use online services to check investments
-- Only 20% want face-to-face communication
+- Only 20% want face-to-face communication[(43)](https://insight.factset.com/four-emerging-hnwi-expectations-wealth-managers-must-meet?hs_amp=true)
 - They prefer email, social media, and mobile apps
 
-**Content preferences**:
+**Content preferences**[(48)](https://view.inews.qq.com/a/20250706A05S6D00):
 - They don't like hard advertising
 - They ignore luxury logos
 - They watch "one-on-one asset planning" content
@@ -57,18 +57,18 @@ HNWI show **"digital-first, value-focused"** behavior:
 
 We studied existing platforms for HNWI:
 
-#### **Tiger 21 - Private Network for Ultra HNWI**
+#### **Tiger 21 - Private Network for Ultra HNWI**[(21)](https://www.torontosuntimes.com/news/tiger-21-premier-peer-membership-network-for-ultra-high-net-worth-individuals-launches-two-new-groups-in-india-with-mumbai-and-bengaluru20251031172805/)
 - Founded 1999
 - 1,700+ members with $200+ billion in assets
 - 140+ private groups in 50+ cities
 - **Strengths**: High-quality members, deep investment sharing, global network
 - **Weaknesses**: Weak digital tools, low tech integration, limited in Asia
 
-#### **YPO - Global CEO Leadership Platform**
+#### **YPO - Global CEO Leadership Platform**[(26)](https://yposb.chapterpro.com/frontend/yposb/index.php)
 - Founded 1950
 - 27,000+ business leaders in 130+ countries
 - **Strengths**: Large global network, diverse learning resources
-- **Weaknesses**: Slow digital transformation, age limits (under 45), limited online interaction
+- **Weaknesses**: Slow digital transformation[(25)](https://www2.ypoconnect.org/), age limits (under 45), limited online interaction
 
 #### **LinkedIn Premium - Professional Social Network**
 - Largest professional network globally
@@ -76,10 +76,10 @@ We studied existing platforms for HNWI:
 - **Strengths**: Huge user base, data-driven matching
 - **Weaknesses**: Not private enough, not focused on HNWI needs, lacks exclusive events
 
-#### **Soho House - High-End Membership Club**
+#### **Soho House - High-End Membership Club**[(34)](https://www.sohohouse.com/?1430383667)
 - 40+ locations worldwide
-- **Strengths**: Global premium venues, lifestyle services, young member discounts
-- **Weaknesses**: Limited digital features, focuses on lifestyle not wealth management, high entry barrier
+- **Strengths**: Global premium venues[(34)](https://www.sohohouse.com/?1430383667), lifestyle services, young member discounts[(31)](https://www.sohohouse.com/en-us/membership)
+- **Weaknesses**: Limited digital features[(33)](https://www.sohohouse.com/en-us/app), focuses on lifestyle not wealth management, high entry barrier
 
 ### 1.4 Market Opportunities
 
